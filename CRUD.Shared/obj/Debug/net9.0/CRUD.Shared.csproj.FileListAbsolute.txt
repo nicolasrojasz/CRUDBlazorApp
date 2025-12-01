@@ -1,0 +1,11 @@
+C:\Users\nrojass\Desktop\CRUDBlazorApp\CRUD.Shared\bin\Debug\net9.0\CRUD.Shared.deps.json
+C:\Users\nrojass\Desktop\CRUDBlazorApp\CRUD.Shared\bin\Debug\net9.0\CRUD.Shared.dll
+C:\Users\nrojass\Desktop\CRUDBlazorApp\CRUD.Shared\bin\Debug\net9.0\CRUD.Shared.pdb
+C:\Users\nrojass\Desktop\CRUDBlazorApp\CRUD.Shared\obj\Debug\net9.0\CRUD.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nrojass\Desktop\CRUDBlazorApp\CRUD.Shared\obj\Debug\net9.0\CRUD.Shared.AssemblyInfoInputs.cache
+C:\Users\nrojass\Desktop\CRUDBlazorApp\CRUD.Shared\obj\Debug\net9.0\CRUD.Shared.AssemblyInfo.cs
+C:\Users\nrojass\Desktop\CRUDBlazorApp\CRUD.Shared\obj\Debug\net9.0\CRUD.Shared.csproj.CoreCompileInputs.cache
+C:\Users\nrojass\Desktop\CRUDBlazorApp\CRUD.Shared\obj\Debug\net9.0\CRUD.Shared.dll
+C:\Users\nrojass\Desktop\CRUDBlazorApp\CRUD.Shared\obj\Debug\net9.0\refint\CRUD.Shared.dll
+C:\Users\nrojass\Desktop\CRUDBlazorApp\CRUD.Shared\obj\Debug\net9.0\CRUD.Shared.pdb
+C:\Users\nrojass\Desktop\CRUDBlazorApp\CRUD.Shared\obj\Debug\net9.0\ref\CRUD.Shared.dll
